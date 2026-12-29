@@ -1,0 +1,114 @@
+## Primer
+[Card: The Sinister Six] has, by far, some of the weirdest card text mechanics in Marvel Snap with multiple interactons at multiple layers.  There are at least three (3) different aspects to discuss:
+  (1) The Draw mechanic
+  (2) The Sinister Six Member Status
+  (3) The Merge mechanic
+
+
+## Card Overview
+Card Name: The Sinister Six
+Cost: 6
+Power: 12
+Card Text:
+  Game Start: The first 6 characters you draw are EVIL! After you play them all, merge them into this and add this to the last one's location. (0/6)
+Effective Text:
+  [Keyword: Game Start]: The first 6 characters you [Keyword: Draw] gain [Status: The Sinister Six Member].
+  [Count: Played The Sinister Six Members]: 0
+  [Required: Played The Sinister Six Members]: 6
+
+[Status: The Sinister Six Member]
+Visual Indicator: Green Aura
+Mechanic Text Status: Hidden
+Text:
+  Unknown (May be in JSON game log data.  Have not looked.)
+Effective Text:
+  [Kyeword: On Reveal]: If [Count: Played The Sinister Six Members] == [Required: Played The Sinister Six Members], Then [Keyword: Merge] all Characters with [Status: The Sinister Six Member] into this Character and add [Card: The Sinister Six] to the last played Sinister Six Member's location.
+
+Notes:
+  (1) The Status applies to Banished & Destroyed Characters.
+  (2) The Merge applies to Banished & Destroyed Characters.
+  (2) The Status is retained through [Card: Sersi], [Card: Blink], and [Card: Merlin]'s [Card: Polymorph].
+  (3) The [Keyword: Merge] does not qualify as a [Keyword: Reveal].  IE, it is NOT advantageous to play your last The Sinister Six Member at [Location: Proscenium] (Characters reveal with +2 Power).
+  (4) This Status and Merge *sometimes* applies to Discarded Characters.  Further testing warranted.
+  (5) Requires successful Merge.  For example, cannot Merge 5 of 6 if something happens to a played Member.
+
+
+## Draw Mechanic
+The "Draw" Keyword is a surprisingly ambiguous mechanic that includes Draws and sometimes includes pseudo-Draws.  Each card you draw a card during the Draw Step (before the Start of Turn Step) qualifies as a [Keyword: Draw].  Likewise, [Card: Adam Warlock]'s [Keyword: End of Turn] conditional draw (if you are winning) and [Card: Cable]'s [Keyword: On Reveal] qualify as [Keyword: Draw]s.  Additionally, some [Keyword: Game Start] mechanics include a hidden mechanic that impacts draw order that qualifies as a [Keyword: Draw].  For example, [Card: Shang-Chi Master of the Rings]' [Keyword: Game Start] mechanic to start with [Card: The Ten Rings] in your opening hand qualifies as a [Keyword: Draw], as does [Card: Quicksilver] and [Card: Agatha Harkness].  [Card: The Ten Rings], [Card: Agatha Harkness], and [Card: Quicksilver] each gain [Status: The Sinister Six Member].
+
+Card Name: Shang-Chi Master of the Rings
+Cost: 3
+Power: 5
+Card Text:
+  Game Start: [The Ten Rings] starts in your hand.
+  On Reveal: Unlock their potential.
+Effective Text:
+  [Keyword: Game Start]: [Keyword: Draw] [Card: The Ten Rings][Status: Locked]
+  [Keyword: On Reveal]: [Card: The Ten Rings][Status: Unlocked]
+
+Card Name: The Ten Rings
+Cost: 2
+Power: 3
+State: Locked
+Card Text:
+  On Reveal: Give another ally here +1 Power.
+
+Card Name: The Ten Rings
+Cost: 2
+Power: 3
+State: Unlocked
+Card Text:
+  End of Turn: Give other allies here +1 Power.
+
+[Card: Dormammu] also includes a [Keyword: Game Start] mechanic that interacts with your opening hand.  [Card: Dormammu] adds [Card: Summoning Ritual (Step 1)] to your opening hand.  It is possible the game treats this as the player drawing [Card: Summoning Ritual (step 1)], but the Summoning Ritual cards are Skills, not Characters, so they cannot not gain [Status: The Sinister Six Member] (and the visual indicator).  If there is ever a [Card: The Sinister Six] effect for Skills, it will likely apply to [Card: Dormammu].
+
+Card Name: Quicksilver
+Cost: 1
+Power: 2
+Card Text: 
+  Starts in your opening hand.
+Effective Text:
+  [Keyword: Game Start]: [Keyword: Draw] $this.
+
+Card Name: Agatha Harkness
+Cost: 6
+Power: 12
+Card Text:
+  Game Start: Draw Agatha.  She controls your cards on even turns.
+Effective Text:
+  [Keyword: Game Start]: [Keyword: Draw] $this.
+  [Keyword: pseudo-Ongoing*]: $this controls your plays on even turns.
+
+* Further testing warranted to see if you can disable Agatha's passive with text debuffs like Enchantress.  If so, change to something like "[Keyword: Ongoing]" with "[Status: Passive]".
+
+
+## Sinister Six Member status
+[Status: The Sinister Six Member]
+Effective Text:
+  [Kyeword: On Reveal]: If [Count: Played The Sinister Six Members] == [Required: Played The Sinister Six Members], Then [Keyword: Merge] all Characters with [Status: The Sinister Six Member] into this Character and add [Card: The Sinister Six] to the last played Character's (with [Status: The Sinister Six Member] location.
+
+Notes:
+  (1) This Status and Merge applies to Destroyed Characters.
+  (2) This Status is retained through Sersi, Blink, and Merlin's Polymorph.
+  (3) The [Keyword: Merge] does not qualify as a [Keyword: Reveal].  IE, it is NOT advantageous to play your last The Sinister Six Member at [Location: Proscenium].  It will only get one instance of +2 Power from the Reveal.
+  (4) This Status and Merge *sometimes* applies to Discarded Characters.  Further testing warranted.
+
+
+## Merge Mechanic
+This math is consistently inconsisent and requires further scrutiny.
+
+
+## Notes to Self:
+I do not understand why my brain insists I explore [Card: Dormammu] & [Card: The Sinister Six] as a potential deck.  I suspect there is an undiscovered shell to abuse the "Destroy as a Doubling Power" effect.  This is the third time I have unsuccessfully explored this idea.  Again, both [Card: Nico Minoru] and [Card: Kid Omega] seem clunky in a deck that insists on playing out its hand for an Curve Out strategy.
+
+Card Name: Dormammu
+Cost: 7
+Power: 13
+Card Text:
+  Game Start: Begin a Summoning Ritual. (Add step 1 to hand.)
+Effective Text:
+  [Keyword: Game Start]: [Keyword: Draw] [Card: Summoning Ritual (step 1)].
+
+Summoning Ritual (Step 1): On Reveal: Merge your highest-Power destroyed card into Dormammu to continue. (step 1/3)
+Summoning Ritual (Step 2): On Reveal: Dormammu steals 1 Power from EACH card here to continue. (step 2/3)
+Summoning Ritual (Step 3): On Reveal: Destroy 2 allies here to summon Dormammu. (step 3/3)
