@@ -1,0 +1,68 @@
+LTGM: Draft #3 with the regular scoring and Deck Augments has nearly completed.
+Here are my notes in no particular order.
+
+This season felt particularly weird.  They introduced Deck Augments to the Draft; I think they tweaked the card rarities; And the holiday break introduced a lot of variation in playskill to the player pool.  That meant swingier games along three independent axes.  
+
+The ability to draft multiple copies of game-breakingly-good-cards seems to have increased.  Get multiple Sasquatches, Iron Mans, etc. seems far, far, far more prevalent now.  Figure out the best card that you can possibly get, and plan to build a deck around it.
+
+Specifically for this season's draft format, the complexity of the game states in the late game exploded.  I do not envy new players who lack knowledge.  Highlighting the numbers, there are roughly...
+  * 600 Ownable Cards and I don't know how many others.  
+    * Of those 600 cards, the game will randomly augment the Power and/or Cost within a range.
+  * ~200 Locations
+  * 10-20 potential card augments, excluding Power and Cost
+  * ~10 Deck Augments
+  * Game engine / turn structure
+  * Specific interactions
+  * Archtype interactions (Citation: Move deck)
+  * Leveraging the Once Per Day win mechanic to space out your wins (and prep by ending the day before on a 4 Win draft run)
+
+In order to excel in draft and "go infinite" by winning enough draft tickets to play for free for the duration of the event, you require knowledge in nearly every single item of the above list, and you require substatial depth of knowledge in each, especially anything and everything to do with specific interactions.
+
+If you are a new player and playing draft, you should assume you are both the food and the chum for everyone else.
+
+The more I think about this season, the worse it feels, and I like draft.  I started this season with at least a 72-73% win rate for the 5-x wins, and high 90's % when 4-x or better.
+
+
+## Top Starter Picks
+These are my general top picks for the format.
+  (1) The Ongoing Starter is likely the best pick this season because multiple copies of Iron Man with the -1 Cost at the Start of Turn Step (which occurs after the Draw Step) Deck Augment allows you to play multiple Iron Mans on curve.
+  (2) The Destroy Starter with the Zombie Deck Augment has the highest, consistent potential ceiling.
+  (3) Boost with Pizza Augment has some realllllllly swingy lines.
+  (4) Swarm snipes a surprising number of games.
+
+## Top Card Picks
+Mystique
+There are so many Card Augments that give Ongoing to cards that do not normally have Ongoing, that Mystique has one of the highest ceilings in this format.
+
+## Deck Augments
+(1) Bite Mark (Zombie Horde) -> Destroy auto-pick
+(2) Consistent Cost Reduction -> Ongoing auto-pick
+(3) Pizzas -> Swarm (Mmmmm, pizza...)
+(4) Collector's Museum (En Sabah Nur's effect) -> Anything you want consistency for.
+(5) Olympia Force (2nd card +3 Power) -> Absolutely Meh unless you get the god draw for your deck.  Even then, squarely mediocre.
+(6) Starbrand (spend all? +2 Power to card in hand) -> +2 Power, honestly, is nothing.  Even if you consistently curve out, that grants you +12 Power.  Even if you get to double some of that with Mister Sinister, or triple it with Brood, you can do better.
+(7) Champion's Helm (Your 4C has -1C and +2P).  Whatever.  Fine-ish.
+
+Which leads us to the Power vs Cost dynamic.  Typically, you have a ratio of Power:Cost, where Power > Cost, and the stronger the ratio (ie, 8P/3C like Gladiator vs 2P/1C like Nico) the better.  Power wins games, but Cost Reduction lets you play more cards for more Power.  This draft season's Deck Augments demonstrate that Cost Reduction is far, far better than Power increase in a vacuum.  Basically, they got it reversed, and the numbers are not comparable.
+
+As long as you win the lane, -1 Cost is consistently better than +2 Power.  I would go so far to say that -1 Cost is consistently better than +3 Power the vast majority of the time.  Unless your Deck Augment can consistently generate +4 Power PER TURN including on Turn 1, you probably should pick a Cost Reduction Augment instead.  The exceptions being Bite Mark (Zombie Horde) and Pizza.
+
+
+## Game State: Complexity
+
+I consider myself a knowledgable player, but there were times where I simply threw my hands up, toss cards into lanes randomly, and let the game sort it out because I couldn't figure out the solve.  If an experienced player cannot solve the game state, including after the game ends and without a timer constraint, how does a new player solve these game states much less predict an opponent's plays?  And, begging the question, how does an experienced player validate the game state really is correct?
+
+
+## Tweaked Rarities
+
+I have argued for many years that cards that have both more impact and are rarer disproportionately impact a game.  IE, whoever acquires (drafts, owns, builds, etc) the new rare super awesome bomb and then successfully plays it (draws and plays in a game), is more likely to win simply because that power card is just so gosh danged powerful.  Ya know, as a selling point.  In a digital game.  Where the company can tweak it later.  (For better or worse...)
+
+After this draft season, I might be wrong.
+
+When you can identify, acquire, and play multiple copies of the best card (ie, see any Cost Reduction strategy above), the game usually turns into solitaire.  Solitaire in an interactive or versus game is, by definition, not interactive.  I am a combo player.  Solitaire good.  Solitaire wins games.
+
+And this consistently applied regardless of my opponent's game state (see Game State: Complexity above) and regardless of the late game complexity (see Game State: Complexity above, again.  It's worth mentioning again.).
+
+I'm still mulling this over, because there are additional concerns like how the "draft deck building vs cards you see per game" varies over the length of your draft run.  It changes the impact of what happens when you have, "Multiples of X," in your deck, and especially when you see all of your cards (for better or worse...) in the first game.  Or what happens when a game of best singles because a game of best multiples vs best multiples?  Or who can double-double-double-double the most?
+
+I don't know how I feel about this.
