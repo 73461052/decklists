@@ -1,0 +1,78 @@
+## Definitions:
+
+These definitions are loose and assume you have played a TCG-style card game before.  The specific details and implementation vary from game to game and change the definitions slightly.  Skip this block if you are familiar with the terminology.  Physical and digital card competitive card games typically have two modes, Constructed and Limited, and Limited usually has two different modes, Sealed and Draft.
+
+Deck: A set of cards the player starts the match with.
+
+Sideboard: A set of cards the player is allowed to access and swap between games during a match.
+
+Main Deck: When a player can bring a Deck with a Sideboard to an event, the game usually differentiates the registered starting Deck as the Main Deck and the Deck in its current state as the Deck.
+
+Event: An event may be a single game, a Best of X Games match, a tournament, etc.  Some games allow the player to include a sideboard and adjust cards betweeen the main deck and sideboard in between games during matches.  IE, both players play Game 1 in a Best of 3 with their main deck, adjust cards 1 for 1 with their sideboard after Game 1 and after Game 2.  When the Constructed Event allows a Sideboard, the Sideboard has a fixed size, and players determine their sideboard before the match just like their main deck.
+
+Limited Time Game Mode ("LTGM"): Snap rotates their additional game modes periodically.
+
+Constructed: A game mode where each player "constructs" a deck before the event and plays that deck for the duration of the event.  This is usually the default game mode.
+
+Limited: Any game mode where where each player receives the same quantity of random cards and constructs their decks from their respective card pools.
+
+Sealed: A Limited game mode where each player opens the same quantity of random cards, usually more than the minimum required deck size, and constructs a deck from those cards, then uses the deck to compete.  IE, one 60-Card Starter deck and two 15-Card Boosters for a total of 90 cards to create a minimum 40-Card deck.
+
+Draft: A Limited game mode where each player opens a random allotment of cards and chooses one card to add to their card pool and passes the rest, repeating some number of times, then constructs a deck from their card pool.
+
+IE, Magic: the Gathering has 15-Card booster packs, and has pods of 8 players sitting adjacent.  Each player has 3 packs of 15-Cards, opens the first pack, picks one card, and passes the remaining 14 Cards to the player on their left.  Repeat the same process for Pack 2, but pass to the right, then to the left again for Pack 3.  This gives each player 45 Cards in their pool to construct their deck, with a minimum of 40 cards for limited formats, including however many basic lands they want.  Players typically run ~23 spells and ~17 lands.
+
+With the advent of digital card games, you can create a single player draft environment, like in Hearthstone, Marvel Snap, and others.
+
+Bananas Mutation: Players who win sufficient games will be offer a set of three cards with Bananas background.  These cards will have significant adjustments to their Cost and/or Power and may also have Augments.  The Bananas Mutation card pool also includes cards specific to other LTGMs, whose text and attributes differ.  Those card variants (card variant, not art variant) are not ownable.
+
+
+## Required Knowledge Topics
+
+1. 600 Ownable Cards and other non-ownable Limited Time Game Modes' variants (Bananas draft mechanic)
+2. ~200 Locations
+3. 10-20 potential card augments, excluding Power and Cost
+4. Power and Cost adjustment ranges
+5. Game Engine & Turn Structure
+6. Archtype Interactions (IE, the Move deck)
+7. Specific Interactions
+8. Leveraging the Once Per Day win mechanic
+9. Bananas draft mechanic
+10. General draft / play order
+11. ~10 Deck Augments
+
+The wider and deeper your knowledge pool is for each of these topics, the better prepared you will be, and you will be better able to capitalize on games to succeed.
+
+
+## Mechanics Specific to Marvel Snap Draft
+
+1. You will choose exactly 12 cards to build a 12 card Deck.  There is no Sideboard.
+2. You may add an Augment to individual cards.  Depending how far you get in your run, you can do this multiple times, and you may Augment a card repeatedly.  (So far, I have seen 1 Card with 3 Augments.  I do not think 4 Augments is possible at this time.)
+3. As of Draft Season 3, you may add an Augment to your deck.  (See Draft/Draft 003 for additional details.)
+4. You pick 10 cards for the first deck, then play a game and expect to see 9 of 10 cards by default (opening hand 3 cards, 1 card per turn, 6 turns).
+5. After your first game, you pick another card, play another game (See 9 of 11).
+6. After your second game, you pick another card, play another game (See 9 of 12).
+7. Two losses and you're out.  5 Wins and you can play for free again.
+8. Bananas Mutation
+
+
+## How to Approach Draft in Marvel Snap
+
+Do all of the items below at the same time and in the order listed, and do all of these items in their numerical order, and do the items with the same number at the same time.
+
+1. Assume you know nothing.
+1. Assume everything you think you know is wrong.
+2. Identify the Starter Decks and build a 12-Card Deck out of those defined cards with multiples allowed, realistically up to 4 copies.  IE, what does the Ongoing Starter Deck with Dazzler, Ant-Man, and Blue Marvel look like if we add 3 copies of Iron Man?  How does this affect (A-ffect, not E-ffect) your future picks?
+2. Identify the best cards in your pseudo-constructed 12-Card Deck and re-evaluate everything you know with -1, -2, and -3 Cost, then do the same for +1, +2, and +3 Power.  IE, what does the Ongoing Starter Deck with Dazzler, Ant-Man, and Blue Marvel look like if we add 3 copies of Iron Man, and give one of those Iron Man -1 Cost and another -2 Cost?  How does this effect (E-ffect, not A-ffect) your prioritization of Mystique?  (Effect is referring to the result, not the action of changing prioritization.  Effect is correct.)
+3. Then do the same for Bananas.  IE, make each card in the card pool (all ownable cards) 1P1C.  Or Bruce Banner vs Hulk, or...  take your pick.
+4. Remember, this limited format has a heavy dose of chaos.  Your opponents' decks will have more (or less?) chaos than your deck.
+5. Now re-evaluate your ideal 12 card deck, compare it to your psueo-constructed deck, throw the constructed ideal deck in the trash, and start all over.  But keep your notes.
+
+If you have ever done any math for Locations like Tarnax IV or Characters like Sersi, or Skills like Polymorph, you understand the gist of the permutations, but for those of you who have not, you can cheat by asking yourself questions like, "What happens if I play this card three turns in a row regardless of cost?"
+
+Those notes are going to give you ranges for the permutations, and those ranges will help you snipe and/or retain games.  The more you play, the more data points you will see, and eventually you will see some extraordinary data points that increase those ranges more.  Sometimes that will feel bad, like playing Ongoing and getting blown out by 1P1C Enchantress (Bananas variant) and some 5-Drop to lose 2 lanes on the last turn you were previously winning.  It happens.  Outliers be damned, change those, "I got tilted," mechanics into, "I learned X," notes to improve your win rate in future games.  You can still be frustrated, too.
+
+
+## Bananas Mutation
+
+And as a final note, any card that can shut down an entire Deck Archtype has especially increased value in Draft.  That value increases exponentially with Cost Reduction and/or Bananas mutation.  IE, a 5-Cost tech card mutated to a 1P1C can be game breakingly powerful to snipe an entire lane on the last turn.  Currently, the top tier Bananas Mutations 1P1C are Enchantress, Captain America, Knull, Arnim Zola, and Iron Man.
